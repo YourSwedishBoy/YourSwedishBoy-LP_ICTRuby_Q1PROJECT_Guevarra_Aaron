@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Itiry Restaurant</title>
+
+
+  <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+  <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+  <style>
+
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #f8cdda, #1d2b64);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #fff;
+    }
+
+    h1 {
+      margin-top: 40px;
+      font-size: 2.8rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      background: -webkit-linear-gradient(#ffec61, #f321d7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p {
+      margin: 5px 0;
+      font-size: 1.1rem;
+    }
+
+    h2 {
+      margin-top: 30px;
+      font-size: 2rem;
+      color: #ffec61;
+      text-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+ 
+    .menu-card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 20px 40px;
+      margin-top: 20px;
+      width: 90%;
+      max-width: 700px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      padding: 14px;
+      text-align: left;
+      font-size: 1.1rem;
+    }
+
+    th {
+      color: #ffe9a0;
+      border-bottom: 2px solid rgba(255,255,255,0.5);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    td {
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+      color: #f8f8f8;
+    }
+
+    tr:hover td {
+      background: rgba(255,255,255,0.1);
+      transition: 0.3s;
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 0.9rem;
+      color: #ddd;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="name1"></h1>
+  <p id="owner"></p>
+  <p id="since"></p>
+
+  <div class="menu-card">
+    <h2 id="heading1"></h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td id="prod_name1"></td><td id="prod_price1"></td></tr>
+        <tr><td id="prod_name2"></td><td id="prod_price2"></td></tr>
+        <tr><td id="prod_name3"></td><td id="prod_price3"></td></tr>
+        <tr><td id="prod_name4"></td><td id="prod_price4"></td></tr>
+        <tr><td id="prod_name5"></td><td id="prod_price5"></td></tr>
+        <tr><td id="prod_name6"></td><td id="prod_price6"></td></tr>
+        <tr><td id="prod_name7"></td><td id="prod_price7"></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+
+
+ 
+  <script type="py" src="main.py"></script>
+
+</body>
+</html>
